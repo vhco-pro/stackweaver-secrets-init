@@ -1,4 +1,4 @@
-<!-- Copyright (c) 2025 VH & Co BV. See LICENSE for details. -->
+<!-- Copyright (c) 2025 VH & Co BV. -->
 
 <div align="center">
 
@@ -38,7 +38,3 @@ docker pull ghcr.io/vhco-pro/stackweaver-secrets-init:latest
 ```
 
 It is not intended to be run by hand; the chart supplies `NAMESPACE` and `SECRETS_SPEC`. See the [Stackweaver documentation](https://stackweaver.sh/docs) for deployment instructions, and [`secretsInit.image`](https://stackweaver.sh/docs/get-started/self-hosting/kubernetes) for pointing the chart at a private mirror.
-
-## License
-
-See [LICENSE](LICENSE) for the applicable terms.
