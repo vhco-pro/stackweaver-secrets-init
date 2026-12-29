@@ -1,4 +1,4 @@
-<!-- Copyright (c) 2025 VH & Co BV. Licensed under the Business Source License 1.1. See LICENSE for details. -->
+<!-- Copyright (c) 2025 VH & Co BV. Licensed under the Apache License, Version 2.0. See LICENSE for details. -->
 
 <div align="center">
 
@@ -10,14 +10,12 @@
 [![Latest Release](https://img.shields.io/github/v/release/vhco-pro/stackweaver-secrets-init?sort=semver)](https://github.com/vhco-pro/stackweaver-secrets-init/releases/latest)
 [![CodeQL](https://github.com/vhco-pro/stackweaver-secrets-init/actions/workflows/codeql.yml/badge.svg)](https://github.com/vhco-pro/stackweaver-secrets-init/actions/workflows/codeql.yml)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/vhco-pro/stackweaver-secrets-init/badge)](https://scorecard.dev/viewer/?uri=github.com/vhco-pro/stackweaver-secrets-init)
-[![License](https://img.shields.io/badge/license-BSL%201.1-blue)](LICENSE)
+[![License Apache-2.0](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
 [![Docs](https://img.shields.io/badge/docs-stackweaver.sh-0ea5e9)](https://stackweaver.sh/docs)
 
 Secret bootstrap container for the [Stackweaver](https://stackweaver.sh) DevOps platform. Creates the Kubernetes Secrets the Helm chart manages on your behalf, before anything else starts.
 
 </div>
-
-This is the public release repository for the Stackweaver Secrets Init container. It is published from the Stackweaver source tree on every release. See the [release sync architecture](https://stackweaver.sh/docs/security/sync-architecture) for how releases are built, signed, and mirrored here.
 
 ## What it does
 
