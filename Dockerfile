@@ -16,5 +16,9 @@ RUN CGO_ENABLED=0 GOOS=linux go build -o secrets-init .
 FROM gcr.io/distroless/static:nonroot@sha256:8ce6dd87e9823c5b48dcfb2c8604714ccb351ce59607327bcc4957448da279b5
 
 COPY --from=builder /build/secrets-init /secrets-init
+COPY LICENSE NOTICE /usr/share/licenses/stackweaver/
+COPY --from=builder /usr/local/go/LICENSE /usr/local/go/PATENTS /usr/share/licenses/stackweaver/go/
+
+LABEL org.opencontainers.image.licenses="Apache-2.0"
 
 ENTRYPOINT ["/secrets-init"]
